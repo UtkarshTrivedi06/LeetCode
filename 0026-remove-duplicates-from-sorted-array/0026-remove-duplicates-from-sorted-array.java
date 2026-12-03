@@ -4,9 +4,7 @@ class Solution {
         for(int i=1;i<nums.length;i++){
             if(nums[c]!=nums[i]){
                 c++;
-                int temp=nums[c];
                 nums[c]=nums[i];
-                nums[i]=temp;
             }
         }
         return c+1;
