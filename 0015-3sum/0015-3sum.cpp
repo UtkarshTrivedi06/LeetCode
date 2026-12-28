@@ -10,7 +10,7 @@ public:
                 int left = i + 1;
                 int right = n - 1;
                 while (left < right) {
-                    long long sum = (long long)nums[i] + nums[left] + nums[right];
+                    int sum = nums[i] + nums[left] + nums[right];
                     if (sum == 0) {
                         ans.push_back({nums[i], nums[left], nums[right]});
                         left++;
